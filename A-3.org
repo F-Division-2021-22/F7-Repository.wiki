@@ -1,0 +1,14 @@
+** 3. Concept Evaluation and Selected Concept
+
+** Pugh Chart
+| Design objective | Weight | Design Idea 1 | Design Idea 2 | Design Idea 3 | Design Idea 4 | Design Idea 5 |
+| Safety           | 6      |       +       |       +       | Datum         |       +       |       +       |
+| Ease of use      | 5      |       +       |       _       | Datum         |       +       |       ++      |
+| Cost             | 2      |       _       |       +       | Datum         |       +       |       _       |
+| Installation     | 3      |       +       |       +       | Datum         |       _       |       +       |
+| Maintenance      | 5      |       --      |       -       | Datum         |       _       |       +       |
+| Aesthetics       | 4      |       +       |       _       | Datum         |       +       |       +       |
+| Space            | 3      |       _       |       +       | Datum         |       +       |       +       |
+| + Score          |        |       18      |       14      | 0             |       20      |       31      |      
+| _ Score          |        |       15      |       14      | 0             |       8       |       2       |
+| Total            |        |        3      |        0      | 0             |       12      |       29      |
