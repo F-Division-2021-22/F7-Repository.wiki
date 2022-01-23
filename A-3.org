@@ -13,3 +13,54 @@
 | _ Score          |        |       15      |       14      | 0             |       8       |       2       |
 | Total            |        |        3      |        0      | 0             |       12      |       29      |
 
+Justification
+Design 1
+| SI No | Objectives   | Score  |  Justification |
+|   1   | Safety       | +6     |  Break system ensures safety than datum|
+|   2   | Ease of use  | +5     |  The motors make it easy for movement|
+|   3   | Cost         | -2     |  This cost more than datum |
+|   4   | Installation | +3     |  Installation is quite better than datum|
+|   5   | Maintenance  | -10    |  parts are complicated  |
+|   6   | Aesthetics   | +4     |  It looks much better than datum |
+|   7   | Space        | -3     |  It takes more space then datum |
+
+Design 2
+| SI NO | Objectives   | Score  | Justification |
+|  1    | Safety       |  +6    | Good parts are used which ensures safety |
+|  2    | Ease of use  |  -5    | Difficult movement with wheels |
+|  3    | Cost         |  +2    | Cost effective |
+|  4    | Installation |  +3    | Better than datum |
+|  5    | Maintenance  |  -5    | Maintenance is quite expensive than datum |
+|  6    | Aesthetics   |  -4    | Not good looking than datum |
+|  7    | Space        |  +3    | Doesn't consume much space |
+
+Design 3 
+| SI NO  | Objectives   | Score  | Justification |
+|  1     | Safety       |   0    |
+|  2     | Ease of use  |   0    |
+|  3     | Cost         |   0    |
+|  4     | Installation |   0    |
+|  5     | Maintenance  |   0    |
+|  6     | Aesthetics   |   0    |
+|  7     | Space        |   0    |
+
+Design 4
+| SI NO  | Objectives   | Score  | Justification |
+|   1    | Safety       | +6     | Brakes provide safety  |
+|   2    | Ease of use  | +5     | Movement is much easier with wheels |
+|   3    | Cost         | +2     | Cost effective |
+|   4    | Installation | -3     | Installation is difficult than datum |
+|   5    | Maintenance  | -5     | parts are expensive |
+|   6    | Aesthetics   | +4     | looks good then datum |
+|   7    | Space        | +3     | Doesn't consume much space |
+
+Design 5
+| SI NO | Objectives   | Score | Justification |
+|   1   | Safety       | +6    | Better safety then datum |
+|   2   | Ease of use  | +10   | Easy with handling |
+|   3   | Cost         |  -2   | It is much expensive then datum |
+|   4   | Installation |  +3   | Installation is quite better then datum |
+|   5   | Maintenance  |  -5   | Maintenance is quite better than datum |
+|   6   | Aesthetics   |  +4   | It looks good than datum |
+|   7   | Space        |  +3   | It doesn't consume much space |
+
