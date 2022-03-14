@@ -3,7 +3,7 @@
 
 **    Need Statement
 
-***  Today's cars consume high amounts of gas and produce exhaust, which is harmful to the enviroment. So there is a need for a solar car which can eliminate this problem.
+***  Today's cars consume high amounts of gas and produce exhaust, which is harmful to the enviroment. So there is a need for a solar car which can eliminate this problem. 
 
 ** Questions and answers
 
@@ -16,7 +16,7 @@
 |  6        | Should the machine be eco-friendly    | Yes       | Function   |
 |  7        | How the car should run? (battery or solar)| Solar      | Constraint |
 |  8        | What should be the dimensions of the car | As compact as possible | Objective |
-|  9        | What other features would you like in the car? | Alert during parking | Function |
+|  9        | What other features would you like in the car? | Metal detector | Function |
 ** 2.2 Basic Survey and requirements
 
 ** 2.3 Identifying Client's Objectives
@@ -37,14 +37,14 @@ Design a solar car within a budget of Rs 2000. The dimensions of the car should 
 
 ** Establish Functions
    1. The car should be eco-friendly
-   2. The car should alert during parking
+   2. The car should have metal detector
    3. The car should be controlled on mobile
 
 **  PROBLEM DEFINITION 3:
 Design a eco-friendly car. It should alert during parking which should be controlled by mobile.
 
 ** PROBLEM DEFINITION:
-Design a automatic car. The car should be as compact as possible and could be made of cardboard to reduce weight .The budget of the car should be within Rs 2000. The dimensions of the car must not exceed 2ft*2ft*2ft. The solar should be eco-friendly. It should alert during parking should be controlled by mobile. 
+Design a automatic car. The car should be as compact as possible and could be made of cardboard to reduce weight .The budget of the car should be within Rs 2000. The dimensions of the car must not exceed 2ft*2ft*2ft. The solar should be eco-friendly. It should have a metal detector and should be controlled by mobile. 
 
     
 
