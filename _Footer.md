@@ -1,3 +1,4 @@
+carbon
 how to reduce CO2 emiss
 ![Break-up-of-average-carbon-footprint-per-capita-for-rural-households-when-wood-is](https://user-images.githubusercontent.com/97152034/160775685-cf4a166a-8e2a-4455-9db6-fe8254e986d1.png)
 ![Break-up-of-average-carbon-footprint-per-capita-for-rural-households-when-wood-is](https://user-images.githubusercontent.com/97152034/160775984-d3d750d9-6a76-4ede-8e0e-c6eaf02e0b03.png)
