@@ -44,7 +44,8 @@ Design a solar car within a budget of Rs 2000. The dimensions of the car should 
 Design a eco-friendly car. It should alert during parking which should be controlled by mobile.
 
 ** PROBLEM DEFINITION:
-Design a automatic car. The car should be as compact as possible and could be made of cardboard to reduce weight .The budget of the car should be within Rs 2000. The dimensions of the car must not exceed 2ft*2ft*2ft. The solar should be eco-friendly. It should have a metal detector and should be controlled by mobile. 
+Design a automatic car. The car should be as compact as possible and could be made of cardboard to reduce weight .The budget of the car should be within Rs 2000. The dimensions of the car must not exceed 2ft*2ft*2ft. The solar should be eco-friendly. It should have a metal detector and should be controlled by mobile.
+
 
     
 
