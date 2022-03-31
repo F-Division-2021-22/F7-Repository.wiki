@@ -13,39 +13,36 @@
 |  3        | Should it be automatic or semi-automatic | Automatic | Objective |
 |  4        | What features would you like to have in the bot (remote control or mobile-controlled) | Mobile-controlled | Function |
 |  5        | what material would you like the bot to be made of? | Cardboard to reduce weight | Objective |
-|  6        | Should the machine be user-friendly    | Yes       | Function   |
+|  6        | Should the bot be user-friendly    | Yes       | Function   |
 |  7        | How the bot should run? (battery or solar)| Solar      | Constraint |
 |  8        | What should be the dimensions of the bot | As compact as possible | Objective |
 |  9        | What other features would you like in the bot? | Metal detector | Function |
 ** 2.2 Basic Survey and requirements
 
 ** 2.3 Identifying Client's Objectives
-    1. The car should be made of cardboard
-    2. The car should be automatic
-    3. The car should be as compact as possible
+    1. The bot should be made of cardboard
+    2. The bot should be automatic
+    3. The bot should be as compact as possible
 
 ** PROBLEM DEFINITION 1:
-Design a automatic car. The car should be as compact as possible and could be made of cardboard to reduce weight.
+Design a solar-powered metal detector bot, which is compact and made using cardboard.
 
 ** 2.4 Identifying constraints
-    1. The budget is 2000
-    2. The car should run on solar
-    3. The size of the car should be 2 feet
+    1. The budget is Rs. 2000
+    2. The bot should run on solar energy
+    3. The size of the bot should be less than 2 feet
 
 ** PROBLEM DEFINITION 2:
-Design a solar car within a budget of Rs 2000. The dimensions of the car should be of 2ft*2ft*2ft.
+Design a solar-powered metal detector bot within a budget of Rs 2000. The dimensions of the bot should be of 2ft*2ft*2ft.
 
 ** Establish Functions
-   1. The car should be eco-friendly
-   2. The car should have metal detector
-   3. The car should be controlled on mobile
+   1. The bot should be user-friendly
+   2. The bot should have metal detector
+   3. The bot should be controlled on mobile
 
-**  PROBLEM DEFINITION 3:
-Design a eco-friendly car. It should alert during parking which should be controlled by mobile.
 
-** PROBLEM DEFINITION:
-Design a automatic car. The car should be as compact as possible and could be made of cardboard to reduce weight .The budget of the car should be within Rs 2000. The dimensions of the car must not exceed 2ft*2ft*2ft. The solar should be eco-friendly. It should have a metal detector and should be controlled by mobile.
-
+** PROBLEM DEFINITION 3:
+Design a solar-powered metal detector bot, which is user-friendly and costs less than Rs.2000.  It should be portable and  should be controlled by mobile.
 
     
 
