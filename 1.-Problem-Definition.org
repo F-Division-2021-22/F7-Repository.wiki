@@ -3,7 +3,8 @@
 
 **    Need Statement
 
-***  Today's cars consume high amounts of gas and produce exhaust, which is harmful to the enviroment. So there is a need for a solar car which can eliminate this problem. 
+***  Interactive Science Model
+****Solar-powered metal detector  
 
 ** Questions and answers
 
