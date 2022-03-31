@@ -3,21 +3,20 @@
 
 **    Need Statement
 
-***  Interactive Science Model
-****Solar-powered metal detector  
+***  Interactive Science Model: Solar-powered metal detector bot
 
 ** Questions and answers
 
 |  S.no     |     Questions   |   Answers   | Category |
-|  1        | What should be the size of the car | 2 feet | Constraint |
-|  2        | What is your budget?| 2000 | Constraint |
-|  3        | Should it be automatic or semi-manual | Automatic | Objective |
-|  4        | What features would you like to have in the car (remote control or mobile) | Mobile | Function |
-|  5        | what surface would you like the car to be made of? | Cardboard to reduce weight | Objective |
-|  6        | Should the machine be eco-friendly    | Yes       | Function   |
-|  7        | How the car should run? (battery or solar)| Solar      | Constraint |
-|  8        | What should be the dimensions of the car | As compact as possible | Objective |
-|  9        | What other features would you like in the car? | Metal detector | Function |
+|  1        | What should be the size of the bot | 2 feet | Constraint |
+|  2        | What is your budget?| Rs. 2000 | Constraint |
+|  3        | Should it be automatic or semi-automatic | Automatic | Objective |
+|  4        | What features would you like to have in the bot (remote control or mobile-controlled) | Mobile-controlled | Function |
+|  5        | what material would you like the bot to be made of? | Cardboard to reduce weight | Objective |
+|  6        | Should the machine be user-friendly    | Yes       | Function   |
+|  7        | How the bot should run? (battery or solar)| Solar      | Constraint |
+|  8        | What should be the dimensions of the bot | As compact as possible | Objective |
+|  9        | What other features would you like in the bot? | Metal detector | Function |
 ** 2.2 Basic Survey and requirements
 
 ** 2.3 Identifying Client's Objectives
