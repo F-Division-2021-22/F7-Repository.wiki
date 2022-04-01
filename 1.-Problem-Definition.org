@@ -3,7 +3,7 @@
 
 **    Need Statement
 
-***  Interactive Science Model: Solar-powered metal detector bot
+*** Solar bot: in Solar-powered metal detector bot
 
 ** Questions and answers
 
