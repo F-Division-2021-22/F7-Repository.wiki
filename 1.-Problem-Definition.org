@@ -13,7 +13,7 @@
 |  3        | Should it be automatic or semi-automatic | Automatic | Objective |
 |  4        | What features would you like to have in the bot (remote control or mobile-controlled) | Mobile-controlled | Function |
 |  5        | Should the bot be user-friendly    | Yes       | Function   |
-|  6        | How the bot should run? (battery or solar)| Solar      | Constraint |
+|  6        | How the bot should run? (battery or solar)| Solar  and recharageable battery    | Constraint |
 |  7        | What should be the dimensions of the bot | As compact as possible | Objective |
 |  9        | What other features would you like in the bot? | Metal detector | Function |
 ** 2.2 Basic Survey and requirements
