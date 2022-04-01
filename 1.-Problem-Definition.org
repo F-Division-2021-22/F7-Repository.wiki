@@ -8,7 +8,7 @@
 ** Questions and answers
 
 |  S.no     |     Questions   |   Answers   | Category |
-|  1        | What should be the size of the bot | 2 feet | Constraint |
+|  1        | What should be the size of the bot | 20*40 cm | Constraint |
 |  2        | What is your budget?| Rs. 2000 | Constraint |
 |  3        | Should it be automatic or semi-automatic | Automatic | Objective |
 |  4        | What features would you like to have in the bot (remote control or mobile-controlled) | Mobile-controlled | Function |
