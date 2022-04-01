@@ -28,7 +28,7 @@ Design a solar-powered metal detector bot, which is compact and made using cardb
 ** 2.4 Identifying constraints
     1. The budget is Rs. 2000
     2. The bot should run on solar energy
-    3. The size of the bot should be less than 2 feet
+    3. The size of the bot should be less than 20*40cm.
 
 ** PROBLEM DEFINITION 2:
 Design a solar-powered metal detector bot within a budget of Rs 2000. The dimensions of the bot should be of 20*40cm.
