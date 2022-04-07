@@ -23,7 +23,7 @@
     2. The bot should be as compact as possible
 
 ** PROBLEM DEFINITION 1:
-Design a solar-powered metal detector bot, which is compact and made using cardboard.
+Design a solar-powered metal detector bot, which is compact.
 
 ** 2.4 Identifying constraints
     1. The budget is Rs. 2000
